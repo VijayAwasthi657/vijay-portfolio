@@ -1,87 +1,99 @@
-
 // Dark / Light Mode
 
 const themeBtn = document.getElementById("theme-btn");
 
-themeBtn.addEventListener("click", () => {
+if(themeBtn){
 
-    document.body.classList.toggle("dark");
+    themeBtn.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark");
 
 
-    if(document.body.classList.contains("dark")){
+        if(document.body.classList.contains("dark")){
 
-        themeBtn.innerHTML = "☀️";
+            themeBtn.innerHTML = "☀️";
 
-    }
-    else{
+        }
+        else{
 
-        themeBtn.innerHTML = "🌙";
+            themeBtn.innerHTML = "🌙";
 
-    }
+        }
 
-});
+    });
+
+}
+
+
+
+// Contact Form
 
 const form = document.getElementById("contactForm");
 
 const message = document.getElementById("msg");
 
 
-form.addEventListener("submit", function(e){
+if(form){
 
-    e.preventDefault();
+    form.addEventListener("submit", function(e){
 
-
-    let name = document.getElementById("name").value;
-
-    let email = document.getElementById("email").value;
-
-    let userMessage = document.getElementById("message").value;
+        e.preventDefault();
 
 
+        let name = document.getElementById("name").value;
 
-    if(name === "" || email === "" || userMessage === ""){
+        let email = document.getElementById("email").value;
 
-
-        message.style.color = "red";
-
-        message.innerHTML = 
-        "Please fill all fields";
-
-
-        return;
-
-    }
+        let userMessage = document.getElementById("message").value;
 
 
 
-    let emailPattern =
-    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if(name === "" || email === "" || userMessage === ""){
+
+
+            message.style.color = "red";
+
+            message.innerHTML = "Please fill all fields";
+
+            return;
+
+        }
 
 
 
-    if(!emailPattern.test(email)){
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 
-        message.style.color="red";
 
-        message.innerHTML=
-        "Enter valid email address";
+        if(!emailPattern.test(email)){
 
 
-        return;
+            message.style.color="red";
 
-    }
-    message.style.color="green";
+            message.innerHTML="Enter valid email address";
 
-    message.innerHTML=
-    "Message sent successfully!";
+            return;
 
-
-    form.reset();
+        }
 
 
-});
 
+        message.style.color="green";
+
+        message.innerHTML="Message sent successfully!";
+
+
+        form.reset();
+
+
+    });
+
+}
+
+
+
+
+// Header Shadow on Scroll
 
 window.addEventListener("scroll",()=>{
 
@@ -89,71 +101,95 @@ window.addEventListener("scroll",()=>{
     const header = document.querySelector("header");
 
 
-    if(window.scrollY > 50){
+    if(header){
 
-        header.style.boxShadow =
-        "0 5px 15px rgba(0,0,0,0.2)";
+        if(window.scrollY > 50){
 
-    }
+            header.style.boxShadow =
+            "0 5px 15px rgba(0,0,0,0.2)";
 
-    else{
+        }
 
-        header.style.boxShadow="none";
+        else{
+
+            header.style.boxShadow="none";
+
+        }
 
     }
 
 
 });
+
+
+
+
 // Login System + Welcome Celebration
 
 function login(){
 
+
     let username = document.getElementById("username").value;
+
     let password = document.getElementById("password").value;
+
 
 
     if(username === "" || password === ""){
 
+
         alert("Please enter username and password");
+
         return;
 
     }
 
 
+
     document.getElementById("loginScreen").style.display="none";
 
 
-    let welcomeBox=document.getElementById("welcomeBox");
+
+    let welcomeBox = document.getElementById("welcomeBox");
+
 
     welcomeBox.style.display="flex";
 
 
-    welcomeBox.innerHTML=
+
+    welcomeBox.innerHTML =
     "<span>🏆 🎉 Welcome "+username+" 🎉 🏆</span>";
 
 
 
-    // Confetti create
+
+    // Confetti
 
     for(let i=0;i<100;i++){
 
+
         let confetti=document.createElement("div");
+
 
         confetti.className="confetti";
 
+
         confetti.style.left=Math.random()*100+"%";
 
-        confetti.style.background=
+
+        confetti.style.background =
         "hsl("+Math.random()*360+",100%,50%)";
 
 
-        confetti.style.animationDuration=
+        confetti.style.animationDuration =
         (Math.random()*2+2)+"s";
 
 
         welcomeBox.appendChild(confetti);
 
+
     }
+
 
 
 
@@ -161,24 +197,37 @@ function login(){
 
     setTimeout(()=>{
 
+
         welcomeBox.style.display="none";
+
 
     },2000);
 
 
+
 }
+
+
+
+
 // Mobile Menu
 
 const menuBtn = document.getElementById("menu-btn");
+
 const navMenu = document.querySelector("nav ul");
 
 
-if(menuBtn){
+
+if(menuBtn && navMenu){
+
 
     menuBtn.addEventListener("click",()=>{
 
+
         navMenu.classList.toggle("active");
 
+
     });
+
 
 }
