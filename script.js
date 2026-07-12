@@ -167,3 +167,18 @@ function login(){
 
 
 }
+// Mobile Menu
+
+const menuBtn = document.getElementById("menu-btn");
+const navMenu = document.querySelector("nav ul");
+
+
+if(menuBtn){
+
+    menuBtn.addEventListener("click",()=>{
+
+        navMenu.classList.toggle("active");
+
+    });
+
+}
