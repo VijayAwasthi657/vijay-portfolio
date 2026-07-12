@@ -294,23 +294,104 @@ footer {
     padding:20px;
 
 }
+/* ===== Mobile Menu ===== */
+
+#menu-btn{
+
+    display:none;
+
+    background:white;
+    border:none;
+
+    font-size:25px;
+
+    padding:5px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
 @media(max-width:768px){
 
-    nav ul {
+    nav{
+
+        flex-direction:row;
+
+        justify-content:space-between;
+
+    }
+
+
+    #menu-btn{
+
+        display:block;
+
+    }
+
+
+    nav ul{
+
+        display:none;
+
+        position:absolute;
+
+        top:70px;
+
+        left:0;
+
+        width:100%;
+
+        background:#2563eb;
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:20px;
+
+    }
+
+
+    nav ul.active{
+
+        display:flex;
+
+    }
+
+
+    nav ul li{
+
+        margin:10px;
+
+    }
+
+
+    nav ul li a{
+
+        font-size:16px;
+
+    }
+
+
+    #theme-btn{
 
         display:none;
 
     }
 
 
-    .hero h1 {
+    .hero h1{
 
         font-size:32px;
 
     }
 
 
-    .cards {
+    .cards{
 
         flex-direction:column;
 
@@ -319,8 +400,6 @@ footer {
     }
 
 }
-
-
 #about {
     background: #dbeafe;
 }
