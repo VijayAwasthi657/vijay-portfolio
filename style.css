@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: #2563eb;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+}
+
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+
+#theme-btn {
+    border: none;
+    background: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.hero {
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-image: url("https://depositphotos-blog.s3.eu-west-1.amazonaws.com/uploads/2019/04/Depositphotos_209179682_m-2015kk.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    position: relative;
+
+}
+
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+
+}
+
+
+.hero-text {
+
+    position: relative;
+    z-index: 2;
+
+}
+
+
+.hero h1 {
+    font-size: 45px;
+}
+
+
+.hero span {
+    color: #facc15;
+}
+
+
+.hero h3 {
+    margin: 15px;
+}
+
+
+.hero p {
+
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+
+}
+
+
+.btn {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 12px 30px;
+
+    background:white;
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+section {
+
+    padding: 80px 10%;
+
+}
+
+
+section h2 {
+
+    text-align:center;
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+#about p {
+
+    text-align:center;
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+
+.cards {
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+}
+
+
+.card {
+
+    background:white;
+
+    width:220px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+
+}
+
+
+.card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+.education-box {
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+
+}
+
+form {
+
+    max-width:500px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+input, textarea {
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+
+textarea {
+
+    height:120px;
+
+}
+
+
+form button {
+
+    padding:15px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+footer {
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+@media(max-width:768px){
+
+    nav ul {
+
+        display:none;
+
+    }
+
+
+    .hero h1 {
+
+        font-size:32px;
+
+    }
+
+
+    .cards {
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+
+
+#about {
+    background: #dbeafe;
+}
+
+
+#skills {
+    background: #ede9fe;
+}
+
+
+#education {
+    background: #dcfce7;
+}
+
+
+#projects {
+    background: #fef3c7;
+}
+
+
+#contact {
+    background: #fee2e2;
+}
+
+
+
+
+section h2 {
+    color: #1e3a8a;
+}.card,
+.education-box {
+
+    background: white;
+
+    border: 2px solid rgba(37,99,235,0.1);
+
+}
+/* LOGIN SCREEN */
+
+/* ===== Attractive Login Page ===== */
+
+#loginScreen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(135deg,#2563eb,#7c3aed,#ec4899);
+
+    z-index:9999;
+}
+
+
+/* Animated background circles */
+
+#loginScreen::before,
+#loginScreen::after{
+
+    content:"";
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,0.15);
+
+    animation:move 6s infinite alternate;
+
+}
+
+
+#loginScreen::before{
+
+    top:10%;
+    left:10%;
+
+}
+
+
+#loginScreen::after{
+
+    bottom:10%;
+    right:10%;
+
+    animation-delay:2s;
+
+}
+
+
+@keyframes move{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(80px);
+    }
+
+}
+
+
+
+.login-box{
+
+    position:relative;
+    z-index:2;
+
+    width:380px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.3);
+
+}
+
+
+
+.login-box h2{
+
+    font-size:35px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.login-box h2::before{
+
+    content:"🔐 ";
+
+}
+
+
+
+.login-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:12px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+}
+
+
+
+.login-box input:focus{
+
+    box-shadow:
+    0 0 15px #fff;
+
+}
+
+
+
+.login-box button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    color:#2563eb;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.login-box button:hover{
+
+    transform:scale(1.05);
+
+    background:#facc15;
+
+    color:black;
+
+}
+
+
+/* WELCOME CELEBRATION */
+
+#welcomeBox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    background:linear-gradient(135deg,#2563eb,#9333ea);
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:45px;
+    font-weight:bold;
+
+    z-index:10000;
+    overflow:hidden;
+}
+
+
+#welcomeBox span{
+    animation: winner 0.8s ease infinite alternate;
+}
+
+
+@keyframes winner{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.2);
+    }
+
+}
+
+
+/* Confetti */
+
+.confetti{
+
+    position:absolute;
+    width:12px;
+    height:12px;
+
+    top:-20px;
+
+    animation:fall 3s linear infinite;
+
+}
+
+
+@keyframes fall{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(100vh) rotate(720deg);
+    }
+
+}
