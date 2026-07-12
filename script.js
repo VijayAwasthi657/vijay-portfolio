@@ -213,21 +213,10 @@ function login(){
 // Mobile Menu
 
 const menuBtn = document.getElementById("menu-btn");
-
 const navMenu = document.querySelector("nav ul");
 
+menuBtn.onclick = function(){
 
+    navMenu.classList.toggle("active");
 
-if(menuBtn && navMenu){
-
-
-    menuBtn.addEventListener("click",()=>{
-
-
-        navMenu.classList.toggle("active");
-
-
-    });
-
-
-}
+};
